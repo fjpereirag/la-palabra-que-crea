@@ -1,0 +1,602 @@
+<!DOCTYPE html>
+<html lang="es" data-variant="pastoral">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>La Palabra que crea · Basílica del Santo Sepulcro, Jerusalén</title>
+<meta name="claude:search" content="Web devocional sobre la basílica del Santo Sepulcro de Jerusalén con seis estancias de lectura: cita bíblica, texto, arqueología y una pausa de oración. Incluye un corte estratigráfico interactivo para bajar capa a capa del pavimento actual a la cantera. Estética nocturna, negro y oro, fotografías con licencia libre y dibujos lineales. Catequesis, peregrinación espiritual, arqueología bíblica.">
+<meta name="description" content="Un camino de fe por la basílica del Santo Sepulcro de Jerusalén: del primer día de la Creación al primer día de la semana. Escritura, tradición y arqueología.">
+<meta name="theme-color" content="#0B0A08">
+<meta property="og:title" content="La Palabra que crea · Santo Sepulcro">
+<meta property="og:description" content="Bajo el Santo Sepulcro había un huerto. Un camino de fe desde la roca hasta la tumba vacía.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<!-- Si el repositorio de GitHub se llama de otra forma, cambia «la-palabra-que-crea» en estas dos líneas -->
+<meta property="og:url" content="https://fjpereirag.github.io/la-palabra-que-crea/">
+<meta property="og:image" content="https://fjpereirag.github.io/la-palabra-que-crea/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="La Palabra que crea: dibujo en oro de la rotonda del Santo Sepulcro sobre fondo negro.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230B0A08'/%3E%3Cpath d='M11 28V17a5 5 0 0 1 10 0v11Z' fill='%23C9A35B'/%3E%3C/svg%3E">
+<link rel="preload" href="assets/fonts/cormorant-garamond.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/source-serif-4.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="assets/img/rotonda-800.webp" imagesrcset="assets/img/rotonda-800.webp 800w, assets/img/rotonda-1400.webp 1400w" imagesizes="(max-width:900px) 70vw, 36vw" fetchpriority="high">
+<style>
+/* Fuentes alojadas en local (SIL Open Font License, ver assets/fonts) */
+@font-face{font-family:"Cormorant Garamond";font-style:normal;font-weight:400 500;font-display:swap;src:url(assets/fonts/cormorant-garamond.woff2) format("woff2")}
+@font-face{font-family:"Cormorant Garamond";font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/cormorant-garamond-italic.woff2) format("woff2")}
+@font-face{font-family:"Source Serif 4";font-style:normal;font-weight:400 600;font-display:swap;src:url(assets/fonts/source-serif-4.woff2) format("woff2")}
+@font-face{font-family:"Source Serif 4";font-style:italic;font-weight:400;font-display:swap;src:url(assets/fonts/source-serif-4-italic.woff2) format("woff2")}
+:root{
+ --font-display:"Fraunces","Times New Roman",serif; --font-body:"Inter",system-ui,sans-serif;
+ --step-hero:clamp(3.5rem,10vw,11rem); --step-h2:clamp(2.4rem,5vw,4.5rem); --step-h3:clamp(1.4rem,2.4vw,2rem);
+ --step-body:clamp(1.05rem,1.1vw,1.2rem); --step-small:.9rem; --step-numeral:clamp(3.5rem,8vw,7.5rem);
+ /* Escala cerrada: seis tamaños. Todo font-size usa uno de estos tokens */
+ --step-quote:var(--step-h3);
+ --bg:#F4F1EA; --fg:#141414; --muted:#5E5A52; --accent:#E2552D;
+ --line:color-mix(in srgb,var(--fg) 12%,transparent);
+ --space-1:.5rem;--space-2:1rem;--space-3:1.5rem;--space-4:2.5rem;--space-5:4rem;--space-6:6.5rem;--space-7:10.5rem;
+ --section-y:clamp(6rem,15vh,12rem); --gutter:clamp(1.25rem,4vw,4rem); --maxw:1440px; --radius:0;
+ --ease-out:cubic-bezier(.22,1,.36,1); --ease-in-out:cubic-bezier(.65,0,.35,1);
+ --dur-micro:180ms; --dur-ui:380ms; --dur-reveal:1000ms; --stagger:80ms;
+}
+:root[data-variant="pastoral"]{
+ --bg:#0B0A08; --fg:#F2EBDD; --muted:#A89F8C; --accent:#C9A35B; --accent-2:#7A1F1F;
+ --bg-2:#14120E; --bg-3:#1C1914;
+ --font-display:"Cormorant Garamond","EB Garamond",Georgia,serif;
+ --font-body:"Source Serif 4","Literata",Georgia,serif; --dur-reveal:1100ms;
+ --line:color-mix(in srgb,var(--accent) 55%,transparent);
+}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:5rem}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--font-body);font-size:var(--step-body);line-height:1.55;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+img,svg{display:block;max-width:100%}
+a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:.2em;text-decoration-thickness:1px}
+a:hover{color:var(--accent)}
+:focus-visible{outline:2px solid var(--accent);outline-offset:4px}
+::selection{background:var(--accent);color:var(--bg)}
+h1,h2,h3{font-family:var(--font-display);font-weight:400;margin:0;letter-spacing:-.02em}
+h3{font-size:var(--step-h3)}
+p{margin:0 0 var(--space-3)}
+.wrap{max-width:var(--maxw);margin-inline:auto;padding-inline:var(--gutter)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:clamp(1rem,2vw,2rem)}
+.skip{position:absolute;left:var(--gutter);top:-4rem;background:var(--accent);color:var(--bg);padding:.75rem 1rem;z-index:20}
+.skip:focus{top:.75rem}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Navegación */
+.nav{position:sticky;top:0;z-index:10;background:var(--bg)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:var(--space-3);min-height:4.25rem}
+.brand{font-family:var(--font-display);font-size:var(--step-h3);text-decoration:none;letter-spacing:-.01em;white-space:nowrap}
+.nav ul{list-style:none;display:flex;gap:clamp(1rem,2vw,2rem);margin:0;padding:0}
+.nav ul a{text-decoration:none;font-size:var(--step-small);color:var(--muted);display:inline-flex;min-height:44px;align-items:center;transition:color var(--dur-micro) var(--ease-out)}
+.nav ul a:hover,.nav ul a[aria-current="true"]{color:var(--fg)}
+.nav .go{color:var(--bg);background:var(--accent);padding:0 1rem;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;font-size:var(--step-small);font-weight:600;transition:transform var(--dur-micro) var(--ease-out)}
+.nav .go:hover{color:var(--bg);transform:translateY(-2px)}
+.nav .go:active{transform:translateY(0) scale(.98)}
+@media (max-width:900px){.nav ul{display:none}}
+@media (max-width:480px){.nav .go{padding:0 .8rem;white-space:nowrap}.nav .go .largo{display:none}}
+.nav .go{white-space:nowrap}
+
+/* Portada */
+.hero{min-height:calc(100svh - 4.25rem);display:grid;align-items:end;padding-block:var(--space-5) var(--space-6);position:relative;overflow:hidden}
+.hero .grid{align-items:end}
+.hero-text{grid-column:1/8;grid-row:1;position:relative;z-index:2}
+.hero h1{font-size:var(--step-hero);line-height:.9;letter-spacing:-.02em;margin-bottom:var(--space-4)}
+.hero h1 .ln{display:block}
+.hero .lede{font-size:var(--step-quote);font-family:var(--font-display);line-height:1.3;max-width:34ch;margin-bottom:var(--space-4)}
+.hero .meta{color:var(--muted);font-size:var(--step-small);max-width:44ch}
+.hero-art{grid-column:8/13;grid-row:1;align-self:stretch;display:flex;align-items:flex-end;justify-content:flex-end}
+
+.btn{display:inline-flex;align-items:center;gap:.6rem;min-height:48px;padding:0 1.5rem;background:var(--accent);color:var(--bg);text-decoration:none;font-weight:600;font-size:var(--step-body);border:0;cursor:pointer;font-family:var(--font-body);transition:transform var(--dur-micro) var(--ease-out),background var(--dur-micro)}
+.btn:hover{color:var(--bg);transform:translateY(-2px)}
+.btn:active{transform:translateY(0) scale(.98)}
+.btn svg{width:1em;height:1em}
+@media (max-width:900px){
+ .hero{align-items:start;padding-top:var(--space-3)}
+ .hero-art{grid-column:1/-1;grid-row:1;justify-content:center;margin-bottom:var(--space-3)}
+ .hero-art .foto{max-height:46svh;width:auto}
+ .hero-art figcaption{position:static;margin-top:var(--space-2)}
+ .hero-art{flex-direction:column;align-items:center}
+ .hero-text{grid-column:1/-1;grid-row:2}
+}
+
+/* Estancias */
+.estancia{padding-block:var(--section-y);position:relative}
+.estancia.tono{background:var(--bg-2)}
+.estancia .grid{align-items:center;row-gap:var(--space-4)}
+.num{font-family:var(--font-display);font-size:var(--step-numeral);line-height:.8;color:var(--accent);grid-column:1/3;align-self:start;letter-spacing:0}
+.cuerpo{grid-column:3/8}
+.figura{grid-column:8/13}
+.estancia.inv .num{grid-column:6/8;grid-row:1}
+.estancia.inv .cuerpo{grid-column:8/13;grid-row:1}
+.estancia.inv .figura{grid-column:1/6;grid-row:1}
+.estancia h2{font-size:var(--step-h2);line-height:.95;margin-bottom:var(--space-4);max-width:14ch}
+.cita{margin:0 0 var(--space-4);font-family:var(--font-display);font-size:var(--step-quote);line-height:1.3;font-style:italic;max-width:32ch}
+.cita p{margin:0 0 .5rem}
+.cita cite{display:block;font-style:normal;font-variant:small-caps;letter-spacing:.04em;font-size:var(--step-body);color:var(--accent);font-family:var(--font-body)}
+.cita + .cita{margin-top:calc(var(--space-2) * -1)}
+.texto{max-width:62ch}
+.texto p:first-child::first-letter{font-family:var(--font-display);color:var(--accent);float:left;font-size:var(--step-h2);line-height:.8;padding:.06em .1em 0 0}
+.plano{color:var(--accent);font-style:italic}
+.pausa{margin-top:var(--space-5);max-width:46ch;font-family:var(--font-display);font-size:var(--step-h3);line-height:1.35}
+.pausa::before{content:"";display:block;width:2.5rem;height:2px;background:var(--accent);margin-bottom:var(--space-2)}
+.pausa b{font-weight:500;color:var(--accent)}
+.figura svg{width:100%;height:auto;max-height:78svh}
+.foto{position:relative;overflow:hidden;background:var(--bg-3);outline:1px solid var(--line);outline-offset:10px}
+.foto img{display:block;width:100%;height:auto}
+.figura .credito{display:block;margin-top:.35rem;font-size:var(--step-small)}
+.figura .credito a{color:var(--muted)}
+.hero-art .foto{width:min(100%,30rem);max-height:calc(100svh - 9rem);aspect-ratio:2/3;margin:10px}
+.hero-art .foto img{height:100%;object-fit:cover}
+.hero-art figcaption{position:absolute;right:0;bottom:-2.2rem;color:var(--muted);font-size:var(--step-small)}
+.hero-art{position:relative}
+@media (max-width:900px){
+ .hero-art .foto{width:auto;height:40svh;max-height:none}
+ .hero-art figcaption{position:static;margin-top:var(--space-2);text-align:center}
+}
+.figura figcaption{margin-top:var(--space-2);color:var(--muted);font-size:var(--step-small);max-width:40ch}
+@media (max-width:900px){
+ .num,.estancia.inv .num{grid-column:1/-1;grid-row:auto}
+ .cuerpo,.estancia.inv .cuerpo{grid-column:1/-1;grid-row:auto}
+ .figura,.estancia.inv .figura{grid-column:1/-1;grid-row:auto;max-width:28rem}
+}
+
+/* Momento firma: bajar al principio */
+.bajar{padding-block:var(--section-y);background:var(--bg-3)}
+.bajar-head{grid-column:1/8;margin-bottom:var(--space-5)}
+.bajar-head h2{font-size:var(--step-h2);line-height:.95;margin-bottom:var(--space-3)}
+.bajar-head p{max-width:56ch}
+.control{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:var(--space-2) var(--space-3);margin-bottom:var(--space-4)}
+.control label{font-family:var(--font-display);font-size:var(--step-h3)}
+.control input[type=range]{flex:1 1 18rem;accent-color:var(--accent);height:44px;cursor:pointer}
+.control .paso{min-width:48px;min-height:48px;background:var(--bg);color:var(--fg);border:0;font-size:var(--step-body);cursor:pointer;font-family:var(--font-body);transition:background var(--dur-micro),color var(--dur-micro)}
+.control .paso:hover{background:var(--accent);color:var(--bg)}
+.estratos{grid-column:1/8;list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:3px}
+.estrato{position:relative;background:var(--bg-2)}
+.estrato button{all:unset;box-sizing:border-box;cursor:pointer;display:grid;grid-template-columns:6.5rem 1fr;align-items:center;gap:var(--space-2);width:100%;min-height:var(--h,4.5rem);padding:.5rem 1rem .5rem 1.25rem;position:relative;overflow:hidden;transition:background var(--dur-ui) var(--ease-out)}
+.estrato button::before{content:"";position:absolute;inset:0;background-image:var(--tex);background-size:var(--tex-size,48px);opacity:.2;transition:opacity var(--dur-ui) var(--ease-out)}
+.estrato button::after{content:"";position:absolute;left:0;top:0;bottom:0;width:5px;background:var(--accent);transform:scaleY(0);transition:transform var(--dur-ui) var(--ease-out)}
+.estrato .anio,.estrato .nombre{position:relative;z-index:1;justify-self:start;background:var(--bg-2);padding:.1rem .4rem;transition:background var(--dur-ui)}
+.estrato button[aria-pressed="true"] .anio,.estrato button[aria-pressed="true"] .nombre{background:var(--bg)}
+.estrato .anio{font-family:var(--font-display);font-size:var(--step-h3);line-height:1;color:var(--muted);transition:color var(--dur-ui)}
+.estrato .nombre{font-size:var(--step-body);color:var(--muted);transition:color var(--dur-ui)}
+.estrato button:hover::before{opacity:.34}
+.estrato button:hover .nombre{color:var(--fg)}
+.estrato button[aria-pressed="true"]{background:var(--bg)}
+.estrato button[aria-pressed="true"]::before{opacity:.42}
+.estrato button[aria-pressed="true"]::after{transform:scaleY(1)}
+.estrato button[aria-pressed="true"] .anio{color:var(--accent)}
+.estrato button[aria-pressed="true"] .nombre{color:var(--fg)}
+.estrato .detalle{padding:0 1.25rem 1.25rem}
+.js .estrato .detalle{display:none}
+.panel{grid-column:8/13;align-self:start;position:sticky;top:6rem;min-height:30rem}
+.panel .p-anio{font-family:var(--font-display);font-size:var(--step-numeral);line-height:.85;color:var(--accent);letter-spacing:-.02em}
+.panel .p-periodo{color:var(--muted);margin:var(--space-2) 0 var(--space-3)}
+.panel h3{font-size:var(--step-h3);line-height:1.1;margin-bottom:var(--space-3)}
+.panel .p-fuente{color:var(--muted);font-size:var(--step-small);margin-top:var(--space-3)}
+.panel .polen{display:none;margin-top:var(--space-3)}
+.panel.es-huerto .polen{display:block}
+.panel .polen svg{width:min(100%,22rem);height:auto}
+.panel-in{transition:opacity var(--dur-ui) var(--ease-out),transform var(--dur-ui) var(--ease-out)}
+.panel-in.cambia{opacity:0;transform:translateY(12px)}
+.nojs-panel{display:none}
+.js .nojs-panel{display:block}
+.js .control.nojs-panel{display:flex}
+@media (max-width:900px){
+ .bajar-head,.estratos,.panel{grid-column:1/-1}
+ .panel{position:relative;top:0;min-height:0;margin:0 0 var(--space-4);order:1}
+ .estratos{order:2}
+ .estrato button{grid-template-columns:4.75rem 1fr;min-height:3.5rem}
+}
+
+/* Hoy */
+.hoy-lista{list-style:none;padding:0;margin:var(--space-4) 0 0;display:grid;gap:var(--space-3)}
+.hoy-lista li{display:grid;grid-template-columns:4.5rem 1fr;gap:var(--space-2)}
+.hoy-lista strong{font-family:var(--font-display);font-weight:500;font-size:var(--step-h3);color:var(--accent);line-height:1.2}
+
+/* Fuentes y pie */
+.fuentes{padding-block:var(--section-y);background:var(--bg-2)}
+.fuentes .f-izq{grid-column:1/6;padding-right:var(--space-4)}
+.fuentes h2{font-size:var(--step-h2);line-height:.95;margin-bottom:var(--space-4)}
+.fuentes .nota.grande{font-size:var(--step-body);color:var(--fg);max-width:40ch}
+.fuentes .lista{grid-column:6/13}
+.fuentes ul{margin:0 0 var(--space-4);padding-left:1.1rem}
+.fuentes li{margin-bottom:var(--space-2);max-width:68ch}
+.fuentes h3{font-size:var(--step-h3);margin:0 0 var(--space-2)}
+.fuentes .nota{color:var(--muted);font-size:var(--step-small);max-width:62ch}
+@media (max-width:900px){.fuentes .f-izq,.fuentes .lista{grid-column:1/-1}}
+footer{padding-block:var(--space-6) var(--space-4)}
+footer .nombre-grande{font-family:var(--font-display);font-size:var(--step-hero);line-height:.85;letter-spacing:-.03em;margin:0 0 var(--space-5)}
+footer .pie{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--space-3);color:var(--muted);font-size:var(--step-small)}
+footer .pie p{margin:0;max-width:44ch}
+
+/* Dibujos */
+.dib{fill:none;stroke:var(--accent);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.dib-fg{fill:none;stroke:var(--fg);stroke-opacity:.55;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+.luz{fill:var(--accent)}
+.haz{fill:var(--accent);opacity:.13}
+.rojo{fill:var(--accent-2)}
+
+/* Movimiento (solo si hay JS y no se pide reducirlo) */
+@media (prefers-reduced-motion:no-preference){
+ .js .rv{opacity:0;transform:translateY(24px);transition:opacity var(--dur-reveal) var(--ease-out),transform var(--dur-reveal) var(--ease-out);transition-delay:calc(var(--i,0) * var(--stagger))}
+ .js .rv.in{opacity:1;transform:none}
+ .js .mask{display:block;overflow:hidden;padding-bottom:.08em}
+ .js .mask > span{display:block;transform:translateY(105%);transition:transform var(--dur-reveal) var(--ease-out);transition-delay:calc(var(--i,0) * 120ms)}
+ .js .in .mask > span,.js .mask.in > span{transform:none}
+ .js .trazo path,.js .trazo circle,.js .trazo ellipse,.js .trazo line,.js .trazo polyline,.js .trazo rect{stroke-dasharray:var(--len,1200);stroke-dashoffset:var(--len,1200);transition:stroke-dashoffset 1.8s var(--ease-in-out)}
+ .js .trazo.in path,.js .trazo.in circle,.js .trazo.in ellipse,.js .trazo.in line,.js .trazo.in polyline,.js .trazo.in rect{stroke-dashoffset:0}
+ .js .foto img{transform:scale(1.1);transition:transform 1.8s var(--ease-out)}
+ .js .in .foto img,.js .foto.in img{transform:none}
+ .js .haz{opacity:0;transition:opacity 3.2s var(--ease-out) .6s}
+ .js .in .haz{opacity:.13}
+ .js .luz-puerta{opacity:0;transition:opacity 2.4s var(--ease-out) 1.4s}
+ .js .in .luz-puerta{opacity:1}
+ .grano{transform-box:fill-box;transform-origin:center;animation:flota 9s var(--ease-in-out) infinite alternate}
+ .grano:nth-child(2n){animation-duration:11s}
+ @keyframes flota{to{transform:translateY(-8px) rotate(14deg)}}
+}
+@media (prefers-reduced-motion:reduce){
+ *{scroll-behavior:auto!important}
+ .rv,.mask>span{transition:opacity 150ms!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#principal">Saltar al contenido</a>
+
+<header class="nav">
+ <div class="wrap">
+  <a class="brand" href="#inicio">La Palabra que crea</a>
+  <nav aria-label="Secciones">
+   <ul>
+    <li><a href="#principio">Principio</a></li>
+    <li><a href="#huerto">El huerto</a></li>
+    <li><a href="#cumplido">Gólgota</a></li>
+    <li><a href="#primer-dia">Primer día</a></li>
+    <li><a href="#hoy">Hoy</a></li>
+    <li><a href="#fuentes">Fuentes</a></li>
+   </ul>
+  </nav>
+  <a class="go" href="#bajar">Bajar<span class="largo">&nbsp;al principio</span></a>
+ </div>
+</header>
+
+<main id="principal">
+
+<section class="hero wrap" id="inicio" aria-labelledby="titulo">
+ <div class="grid">
+  <div class="hero-text">
+   <h1 id="titulo" class="rv"><span class="mask"><span class="ln">La Palabra</span></span><span class="mask" style="--i:1"><span class="ln">que crea</span></span></h1>
+   <p class="lede rv" style="--i:3">Un camino de fe por el Santo Sepulcro de Jerusalén, del primer día de la Creación al primer día de la semana.</p>
+   <p class="rv" style="--i:4"><a class="btn" href="#bajar">Bajar al principio <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2v11M3 8l5 5 5-5" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></p>
+   <p class="meta rv" style="--i:5">Seis estancias para leer despacio. Escritura, tradición y arqueología, cada una con su nombre.</p>
+  </div>
+  <figure class="hero-art rv" style="--i:2">
+   <div class="foto"><img src="assets/img/rotonda-800.webp" srcset="assets/img/rotonda-800.webp 800w, assets/img/rotonda-1400.webp 1400w" sizes="(max-width:900px) 70vw, 36vw" width="800" height="1198" fetchpriority="high" alt="Cúpula de la rotonda de la Anástasis con su óculo abierto; debajo asoma la parte alta de la edícula que cubre la tumba."></div>
+   <figcaption>Rotonda de la Anástasis. Foto: <a href="https://commons.wikimedia.org/wiki/File:Dome_of_the_Rotunda,_2019_(02).jpg">Bahnfrend</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>, tono modificado.</figcaption>
+  </figure>
+  </div>
+ </div>
+</section>
+
+<section class="estancia" id="principio" aria-labelledby="t1">
+ <div class="wrap grid">
+  <span class="num rv" aria-hidden="true">I</span>
+  <div class="cuerpo">
+   <h2 id="t1" class="rv"><span class="sr">Estancia I. </span>En el principio, la roca</h2>
+   <blockquote class="cita rv" style="--i:1"><p>«Dijo Dios: “Exista la luz”. Y la luz existió.»</p><cite>Gn 1,3</cite></blockquote>
+   <blockquote class="cita rv" style="--i:2"><p>«En el principio existía el Verbo… Por medio de él se hizo todo.»</p><cite>Jn 1,1.3</cite></blockquote>
+   <div class="texto rv" style="--i:3">
+    <p>Antes de cualquier iglesia hubo una piedra. Fuera de las murallas de Jerusalén funcionó una cantera de piedra caliza, desde el siglo VIII hasta el siglo I antes de Cristo <span class="plano">(dato arqueológico)</span>. De esa roca se sacaron bloques para construir la ciudad; lo que quedó fue un terreno herido, lleno de cortes y desniveles.</p>
+    <p>La Biblia empieza igual: con una tierra que «estaba informe y vacía» (Gn 1,2) sobre la que Dios pronuncia una palabra. Dios no trabaja sobre lo bonito, sino sobre lo que está a oscuras. Su primera obra es la luz.</p>
+   </div>
+   <p class="pausa rv" style="--i:4"><b>Pausa.</b> Señor, hay en mí zonas de cantera: cortadas, vacías, sin forma. Pronuncia sobre ellas tu Palabra.</p>
+  </div>
+  <figure class="figura rv" style="--i:2">
+   <div class="foto"><img src="assets/img/santa-elena-800.webp" srcset="assets/img/santa-elena-800.webp 800w, assets/img/santa-elena-1400.webp 1400w" sizes="(max-width:900px) 92vw, 36vw" width="800" height="531" loading="lazy" decoding="async" alt="Capilla de Santa Elena: nave de piedra con arcos, lámparas colgantes y peregrinos en el suelo de mosaico."></div>
+   <figcaption>Capilla de Santa Elena, en el nivel inferior de la basílica. Junto a ella se baja a la capilla de la Invención de la Cruz, abierta en la roca de la antigua cantera. <span class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Chapel_of_Saint_Helena_in_the_lower_level_of_The_Church_of_the_Holy_Sepulchre_(10806198943).jpg">Jorge Láscar</a>, <a href="https://creativecommons.org/licenses/by/2.0/deed.es">CC BY 2.0</a>, tono modificado.</span></figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="estancia inv tono" id="huerto" aria-labelledby="t2">
+ <div class="wrap grid">
+  <span class="num rv" aria-hidden="true">II</span>
+  <div class="cuerpo">
+   <h2 id="t2" class="rv"><span class="sr">Estancia II. </span>Había un huerto</h2>
+   <blockquote class="cita rv" style="--i:1"><p>«Luego el Señor Dios plantó un jardín en Edén, hacia Oriente…»</p><cite>Gn 2,8</cite></blockquote>
+   <blockquote class="cita rv" style="--i:2"><p>«Había un huerto en el sitio donde lo crucificaron, y en el huerto, un sepulcro nuevo…»</p><cite>Jn 19,41</cite></blockquote>
+   <div class="texto rv" style="--i:3">
+    <p>Entre 2022 y 2025, al restaurar el pavimento de la basílica, el equipo de la Universidad La Sapienza de Roma, dirigido por Francesca Romana Stasolla, excavó bajo el suelo. Encontraron la vieja cantera, tumbas excavadas en la roca y pequeñas parcelas cultivadas, con polen y semillas de olivo y de vid de hace unos dos mil años <span class="plano">(dato arqueológico)</span>.</p>
+    <p>La arqueología no demuestra la fe, pero aquí la escucha: el paisaje que describe san Juan, un huerto con un sepulcro nuevo, es el que ha aparecido bajo las losas. La historia de la salvación empieza en un jardín y vuelve a empezar en otro.</p>
+   </div>
+   <p class="pausa rv" style="--i:4"><b>Pausa.</b> Lo que parecía tierra de muertos era tierra de cultivo. ¿Qué está sembrando Dios hoy en mi vida?</p>
+  </div>
+  <figure class="figura trazo rv" style="--i:2">
+   <svg viewBox="0 0 400 500" aria-hidden="true">
+    <defs><path id="hoja" d="M0 0 C12 -9 36 -9 50 0 C36 9 12 9 0 0 Z"/></defs>
+    <path class="dib" d="M50 470 C120 380 190 300 340 60" style="--len:520"/>
+    <g class="dib">
+     <use href="#hoja" transform="translate(90 420) rotate(-70)"/><use href="#hoja" transform="translate(96 414) rotate(-10)"/>
+     <use href="#hoja" transform="translate(140 362) rotate(-80)"/><use href="#hoja" transform="translate(146 356) rotate(-20)"/>
+     <use href="#hoja" transform="translate(196 296) rotate(-95)"/><use href="#hoja" transform="translate(204 290) rotate(-25)"/>
+     <use href="#hoja" transform="translate(250 220) rotate(-100)"/><use href="#hoja" transform="translate(258 212) rotate(-30)"/>
+     <use href="#hoja" transform="translate(300 140) rotate(-110)"/><use href="#hoja" transform="translate(306 132) rotate(-40)"/>
+    </g>
+    <ellipse class="rojo" cx="168" cy="345" rx="7" ry="9"/><ellipse class="rojo" cx="230" cy="268" rx="7" ry="9"/><ellipse class="rojo" cx="281" cy="190" rx="7" ry="9"/>
+    <path class="dib-fg" d="M40 140 C70 120 100 150 90 180 C80 210 40 200 50 170 M90 180 C120 200 110 240 80 250" style="--len:300"/>
+    <path class="dib-fg" d="M60 240 l-14 -20 l22 4 l-4 -22 l18 16 l8 -20 l6 22 l18 -12 l-6 22 l22 2 l-20 12 Z" style="--len:300"/>
+   </svg>
+   <figcaption>Rama de olivo y zarcillo de vid: dos de las plantas cuyo polen apareció bajo la basílica. Dibujo, no fotografía.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="estancia" id="cumplido" aria-labelledby="t3">
+ <div class="wrap grid">
+  <span class="num rv" aria-hidden="true">III</span>
+  <div class="cuerpo">
+   <h2 id="t3" class="rv"><span class="sr">Estancia III. </span>Está cumplido</h2>
+   <blockquote class="cita rv" style="--i:1"><p>«Y habiendo concluido el día séptimo la obra que había hecho, descansó…»</p><cite>Gn 2,2</cite></blockquote>
+   <blockquote class="cita rv" style="--i:2"><p>«Jesús, cuando tomó el vinagre, dijo: “Está cumplido”. E, inclinando la cabeza, entregó el espíritu.»</p><cite>Jn 19,30</cite></blockquote>
+   <div class="texto rv" style="--i:3">
+    <p>Dentro de la basílica, a pocos pasos de la tumba, se sube a la roca del Calvario. En tiempos de Jesús el lugar estaba fuera de la ciudad; poco después, en los años 41–42, la ampliación de la muralla de Herodes Agripa lo dejó dentro <span class="plano">(dato histórico)</span>. Que esta sea la roca de la crucifixión lo sostiene la memoria de la comunidad cristiana de Jerusalén, que Constantino recogió en el siglo IV <span class="plano">(tradición)</span>.</p>
+    <p>En la cruz, Jesús no dice «se acabó», sino «está cumplido»: la obra está terminada, como al final de la primera creación. Lo que viene después es el descanso del sábado.</p>
+   </div>
+   <p class="pausa rv" style="--i:4"><b>Pausa.</b> Te entrego lo que no sé terminar. Que en mí también se cumpla tu obra.</p>
+  </div>
+  <figure class="figura rv" style="--i:2">
+   <div class="foto"><img src="assets/img/golgota-800.webp" srcset="assets/img/golgota-800.webp 800w, assets/img/golgota-1400.webp 1400w" sizes="(max-width:900px) 92vw, 36vw" width="800" height="1067" loading="lazy" decoding="async" alt="La roca del Gólgota, gris y agrietada, protegida tras un cristal con marco de madera."></div>
+   <figcaption>La roca del Calvario, visible tras un cristal dentro de la basílica. <span class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Holy_Land_2018_(2)_P193_Jerusalem_Holy_Sepulchre_Golgotha_rock.jpg">Fallaner</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>, tono modificado.</span></figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="bajar" id="bajar" aria-labelledby="tb">
+ <div class="wrap grid">
+  <div class="bajar-head">
+   <h2 id="tb" class="rv">Bajar al principio</h2>
+   <p class="rv" style="--i:1">Bajo los pies del peregrino hay dos mil años de suelo, y más abajo, la roca. Baja capa a capa, desde el pavimento de hoy hasta la cantera. En cada capa se dice si lo que lees es un dato arqueológico, una tradición o una hipótesis.</p>
+  </div>
+  <div class="control rv nojs-panel" style="--i:2">
+   <label for="prof">Profundidad</label>
+   <button class="paso" type="button" id="subir" aria-label="Subir una capa">↑</button>
+   <input type="range" id="prof" min="0" max="7" step="1" value="0" aria-valuetext="Hoy">
+   <button class="paso" type="button" id="bajarBtn" aria-label="Bajar una capa">↓</button>
+  </div>
+  <ol class="estratos" id="estratos"></ol>
+  <div class="panel nojs-panel" id="panel" aria-live="polite">
+   <div class="panel-in" id="panelIn"></div>
+   <div class="polen" aria-hidden="true">
+    <svg viewBox="0 0 360 120">
+     <g class="grano"><circle class="dib" cx="40" cy="60" r="22"/><circle class="luz" cx="40" cy="42" r="3"/><circle class="luz" cx="24" cy="70" r="3"/><circle class="luz" cx="56" cy="70" r="3"/></g>
+     <g class="grano"><circle class="dib" cx="120" cy="50" r="16"/><circle class="luz" cx="120" cy="37" r="2.5"/><circle class="luz" cx="109" cy="57" r="2.5"/><circle class="luz" cx="131" cy="57" r="2.5"/></g>
+     <g class="grano"><ellipse class="dib" cx="200" cy="66" rx="20" ry="26"/><path class="dib" d="M200 44 V88"/></g>
+     <g class="grano"><circle class="dib" cx="280" cy="54" r="19"/><circle class="luz" cx="280" cy="38" r="3"/><circle class="luz" cx="266" cy="62" r="3"/><circle class="luz" cx="294" cy="62" r="3"/></g>
+     <g class="grano"><ellipse class="dib" cx="336" cy="80" rx="12" ry="16"/><path class="dib" d="M336 66 V94"/></g>
+    </svg>
+    <p class="p-fuente">Granos de polen dibujados, no a escala. «Cúbrase la tierra de verdor, de hierba verde» (Gn 1,11).</p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="estancia" id="primer-dia" aria-labelledby="t4">
+ <div class="wrap grid">
+  <span class="num rv" aria-hidden="true">IV</span>
+  <div class="cuerpo">
+   <h2 id="t4" class="rv"><span class="sr">Estancia IV. </span>El primer día de la semana</h2>
+   <blockquote class="cita rv" style="--i:1"><p>«Pasó una tarde, pasó una mañana: el día primero.»</p><cite>Gn 1,5</cite></blockquote>
+   <blockquote class="cita rv" style="--i:2"><p>«El primer día de la semana, María la Magdalena fue al sepulcro al amanecer, cuando aún estaba oscuro…»</p><cite>Jn 20,1</cite></blockquote>
+   <div class="texto rv" style="--i:3">
+    <p>San Juan no elige las palabras al azar. La resurrección sucede «el primer día»: el mismo día en que Dios dijo «exista la luz». En la tumba vacía comienza una creación nueva <span class="plano">(lectura de la Escritura)</span>.</p>
+    <p>La tumba venerada está hoy dentro de la edícula, en el centro de la rotonda. En 2023, la excavación delante de la edícula sacó a la luz un pavimento de losas colocado a finales del siglo IV: bajo él había un conjunto de monedas, las más recientes del emperador Valente (364–378). También aparecieron la roca alisada por el paso de tantos peregrinos y los restos de un pequeño altar <span class="plano">(dato arqueológico, Custodia de Tierra Santa)</span>.</p>
+   </div>
+   <p class="pausa rv" style="--i:4"><b>Pausa.</b> Aún está oscuro en algunas cosas. Como María, voy de todos modos.</p>
+  </div>
+  <figure class="figura rv" style="--i:2">
+   <div class="foto"><img src="assets/img/edicula-800.webp" srcset="assets/img/edicula-800.webp 800w, assets/img/edicula-1400.webp 1400w" sizes="(max-width:900px) 92vw, 36vw" width="800" height="1200" loading="lazy" decoding="async" alt="La edícula de mármol en el centro de la rotonda, con la galería de columnas detrás."></div>
+   <figcaption>La edícula de 1810, que cubre la tumba venerada, en el centro de la rotonda. <span class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Sepulchre_The_Aedicule,_Which_Contains_the_Holy_Sepulchre_Itself_(42582140794).jpg">Gary Todd</a>, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.es">CC0</a>, tono modificado.</span></figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="estancia inv tono" id="hortelano" aria-labelledby="t5">
+ <div class="wrap grid">
+  <span class="num rv" aria-hidden="true">V</span>
+  <div class="cuerpo">
+   <h2 id="t5" class="rv"><span class="sr">Estancia V. </span>Lo tomó por el hortelano</h2>
+   <blockquote class="cita rv" style="--i:1"><p>«Ella, tomándolo por el hortelano… Jesús le dice: “¡María!”.»</p><cite>Jn 20,15–16</cite></blockquote>
+   <div class="texto rv" style="--i:3">
+    <p>María Magdalena no se equivoca del todo. El que está ante ella sí es un jardinero: el que plantó el primer jardín y ahora cuida el nuevo. Muchos Padres de la Iglesia leyeron aquí a Cristo como el nuevo Adán, que vuelve a abrir el paraíso <span class="plano">(lectura espiritual)</span>.</p>
+    <p>Y la reconoce cuando la llama por su nombre. La Palabra que creó el mundo diciendo «exista» crea ahora una discípula diciendo «María». A cada uno de nosotros también nos crea así: llamándonos.</p>
+   </div>
+   <p class="pausa rv" style="--i:4"><b>Pausa.</b> Escucha tu nombre en su boca. Quédate un momento en silencio.</p>
+  </div>
+  <figure class="figura trazo rv" style="--i:2">
+   <svg viewBox="0 0 400 500" aria-hidden="true">
+    <path class="dib-fg" d="M20 470 C80 430 140 440 200 420 C260 400 320 410 380 380" style="--len:420"/>
+    <path class="dib" d="M100 470 C90 420 120 400 150 410 C200 425 230 400 260 420 C300 445 300 470 300 470" style="--len:500"/>
+    <path class="dib" d="M200 418 C198 360 204 300 200 220" style="--len:220"/>
+    <path class="dib" d="M200 300 C170 290 150 260 150 230 C180 236 198 262 200 300 Z" style="--len:200"/>
+    <path class="dib" d="M201 260 C230 250 250 220 252 190 C222 196 204 222 201 260 Z" style="--len:200"/>
+    <path class="dib" d="M200 220 C194 200 196 186 200 176 C204 186 206 200 200 220 Z" style="--len:100"/>
+    <circle class="luz" cx="200" cy="160" r="4"/>
+   </svg>
+   <figcaption>Un brote que sale de la piedra. Dibujo simbólico.</figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="estancia" id="hoy" aria-labelledby="t6">
+ <div class="wrap grid">
+  <span class="num rv" aria-hidden="true">VI</span>
+  <div class="cuerpo">
+   <h2 id="t6" class="rv"><span class="sr">Estancia VI. </span>Hago nuevas todas las cosas</h2>
+   <blockquote class="cita rv" style="--i:1"><p>«Mira, hago nuevas todas las cosas».</p><cite>Ap 21,5</cite></blockquote>
+   <div class="texto rv" style="--i:3">
+    <p>Esta basílica ha sido incendiada, arrasada y levantada otra vez. Es casi una parábola de la Iglesia: lo que es de Dios no se queda en ruinas. Hoy la comparten tres comunidades, la ortodoxa griega, la Custodia franciscana de Tierra Santa y la armenia, que juntas encargaron la restauración del pavimento.</p>
+   </div>
+   <ul class="hoy-lista rv" style="--i:4">
+    <li><strong>335</strong><span>El 13 de septiembre se inaugura el conjunto levantado por orden de Constantino.</span></li>
+    <li><strong>1009</strong><span>El califa al-Hakim manda destruirlo; solo resisten partes de la rotonda.</span></li>
+    <li><strong>1149</strong><span>Los cruzados consagran la iglesia que une el Calvario y la tumba. La Custodia lo celebra cada 15 de julio.</span></li>
+    <li><strong>1810</strong><span>Tras el incendio de 1808 se construye la edícula que vemos hoy.</span></li>
+   </ul>
+   <p class="pausa rv" style="--i:5"><b>Pausa.</b> Señor, lo que en mí está en ruinas no es el final. Reconstruye.</p>
+  </div>
+  <figure class="figura rv" style="--i:2">
+   <div class="foto"><img src="assets/img/fachada-800.webp" width="800" height="1198" loading="lazy" decoding="async" alt="Fachada cruzada de la basílica, con dos puertas en arco (una tapiada) y el campanario a la izquierda, vista desde el patio con peregrinos."></div>
+   <figcaption>La fachada de los cruzados, desde el patio de entrada. <span class="credito">Foto: <a href="https://commons.wikimedia.org/wiki/File:571.Courtyard.Church_of_the_Holy_Sepulchre.Jerusalem.jpg">Oleg Moro</a>, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es">CC BY-SA 3.0</a>, tono modificado.</span></figcaption>
+  </figure>
+ </div>
+</section>
+
+<section class="fuentes" id="fuentes" aria-labelledby="tf">
+ <div class="wrap grid">
+  <div class="f-izq"><h2 id="tf">Fuentes</h2>
+   <p class="nota grande">Las fotografías son de Wikimedia Commons, con su autor y licencia al pie; se les ha unificado el tono. Los dibujos son esquemas simbólicos, no planos de excavación. Que el lugar sea el del Calvario y la tumba de Jesús es una tradición antigua y bien fundada. La arqueología la acompaña, pero no puede probarla.</p>
+  </div>
+  <div class="lista">
+   <h3>Arqueología e historia</h3>
+   <ul>
+    <li>Custodia de Tierra Santa, <a href="https://www.custodia.org/?p=514438">Basílica del Santo Sepulcro</a> (historia del santuario: cantera, Constantino, al-Hakim, Monómaco, cruzados, edícula de 1810).</li>
+    <li>Custodia de Tierra Santa, <a href="https://www.custodia.org/sites/default/files/2023-07/comunicato_luglio_2023_iteng.pdf">Comunicado de julio de 2023</a> sobre la excavación delante de la edícula (F. R. Stasolla, Sapienza).</li>
+    <li>Custodia de Tierra Santa, <a href="https://custodia.org/en/news/statement-state-conservation-work-floor-basilica-holy-sepulchre">Estado de los trabajos del pavimento</a> (2022).</li>
+    <li>F. R. Stasolla, <a href="https://iris.uniroma1.it/handle/11573/1735346">«Un progetto per Gerusalemme: lo scavo del Santo Sepolcro fra riflessioni e nuovi dati»</a>, Rendiconti PARA 96 (2024).</li>
+    <li>Informe preliminar de la campaña 2025, <a href="https://iris.uniroma1.it/handle/11573/1763575">Sapienza Università di Roma</a>.</li>
+    <li>Custodia de Tierra Santa, <a href="https://cicts.org/it/node/40158">Dedicación de la basílica</a> (consagración de 1149, fiesta del 15 de julio).</li>
+   </ul>
+   <h3>Escritura</h3>
+   <p class="nota">Citas tomadas de la <a href="https://www.conferenciaepiscopal.es/biblia/">Sagrada Biblia, versión oficial de la Conferencia Episcopal Española</a> (2010), cotejadas con su edición en línea. Los puntos suspensivos marcan que el versículo continúa.</p>
+   <h3>Fotografías</h3>
+   <ul>
+    <li>Rotonda de la Anástasis: Bahnfrend, 2019, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Dome_of_the_Rotunda,_2019_(02).jpg">Wikimedia Commons</a>.</li>
+    <li>Capilla de Santa Elena: Jorge Láscar, 2012, <a href="https://creativecommons.org/licenses/by/2.0/deed.es">CC BY 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Chapel_of_Saint_Helena_in_the_lower_level_of_The_Church_of_the_Holy_Sepulchre_(10806198943).jpg">Wikimedia Commons</a>.</li>
+    <li>Roca del Gólgota: Fallaner, 2018, <a href="https://creativecommons.org/licenses/by-sa/4.0/deed.es">CC BY-SA 4.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Holy_Land_2018_(2)_P193_Jerusalem_Holy_Sepulchre_Golgotha_rock.jpg">Wikimedia Commons</a>.</li>
+    <li>Edícula: Gary Todd, 2018, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.es">CC0</a>, <a href="https://commons.wikimedia.org/wiki/File:Church_of_the_Holy_Sepulchre_The_Aedicule,_Which_Contains_the_Holy_Sepulchre_Itself_(42582140794).jpg">Wikimedia Commons</a>.</li>
+    <li>Fachada: Oleg Moro, 2011, <a href="https://creativecommons.org/licenses/by-sa/3.0/deed.es">CC BY-SA 3.0</a>, <a href="https://commons.wikimedia.org/wiki/File:571.Courtyard.Church_of_the_Holy_Sepulchre.Jerusalem.jpg">Wikimedia Commons</a>.</li>
+   </ul>
+   <p class="nota">Todas recortadas a escala y viradas a negro y oro. Las versiones modificadas de las fotos con licencia BY-SA se comparten con la misma licencia. Tipografías Cormorant Garamond y Source Serif 4, bajo licencia SIL Open Font License.</p>
+  </div>
+ </div>
+</section>
+
+</main>
+
+<footer>
+ <div class="wrap">
+  <p class="nombre-grande" aria-hidden="true">La Palabra que crea</p>
+  <div class="pie">
+   <p>Un camino de fe por la basílica del Santo Sepulcro de Jerusalén.</p>
+   <p>Parroquia de Santa Casilda · Carabanchel, Madrid</p>
+   <p><a href="#inicio">Volver al principio</a></p>
+  </div>
+ </div>
+</footer>
+
+<script>
+(function(){
+ document.documentElement.classList.add('js');
+ var reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+ var tex = {
+  piedra:"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='48' height='24'%3E%3Cpath d='M0 .5H48M.5 0V12M24.5 12V24M0 12.5H48' stroke='%23C9A35B' stroke-width='1' fill='none'/%3E%3C/svg%3E\")",
+  marmol:"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='32'%3E%3Cpath d='M0 .5H64M.5 0V32M32.5 0V32' stroke='%23C9A35B' fill='none'/%3E%3Cpath d='M6 20c8-6 14 4 22-2' stroke='%23F2EBDD' stroke-opacity='.5' fill='none'/%3E%3C/svg%3E\")",
+  arco:"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40'%3E%3Cpath d='M4 40V22a16 16 0 0 1 32 0v18' stroke='%23C9A35B' fill='none'/%3E%3C/svg%3E\")",
+  ruina:"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='28'%3E%3Cpath d='M2 26l8-6 6 4 10-10 6 6 10-8' stroke='%23C9A35B' fill='none'/%3E%3C/svg%3E\")",
+  tierra:"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='30' height='30'%3E%3Ccircle cx='6' cy='8' r='1.4' fill='%23C9A35B'/%3E%3Ccircle cx='20' cy='18' r='1.1' fill='%23F2EBDD'/%3E%3Ccircle cx='26' cy='5' r='.9' fill='%23C9A35B'/%3E%3C/svg%3E\")",
+  huerto:"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='40'%3E%3Cpath d='M8 30c6-8 16-8 22 0-6 6-16 6-22 0Z' stroke='%23C9A35B' fill='none'/%3E%3Ccircle cx='42' cy='12' r='3' fill='%237A1F1F'/%3E%3C/svg%3E\")",
+  cantera:"url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='60' height='40'%3E%3Cpath d='M0 30h14V18h16V8h18v12h12' stroke='%23C9A35B' fill='none'/%3E%3Cpath d='M20 26l6 5M30 26l6 5' stroke='%23F2EBDD' stroke-opacity='.5'/%3E%3C/svg%3E\")"
+ };
+
+ var capas = [
+  {anio:"Hoy", corto:"2022–2025", periodo:"Nuestros días", nombre:"El pavimento restaurado", t:"marmol", h:"4.25rem",
+   texto:"Las tres comunidades que custodian la basílica, el Patriarcado ortodoxo griego, la Custodia de Tierra Santa y el Patriarcado armenio, encargaron a La Sapienza de Roma la excavación mientras se restauraba el suelo. Se trabajó por zonas, sin cerrar la basílica a los peregrinos, y la obra entró en su fase final en 2025.",
+   plano:"Dato", fuente:"Custodia de Tierra Santa (2022); Sapienza, campaña 2025."},
+  {anio:"1810", corto:"1808–1810", periodo:"Periodo otomano", nombre:"La edícula de hoy", t:"arco", h:"4.25rem",
+   texto:"Un incendio en 1808 dañó gravemente la rotonda. La comunidad ortodoxa griega levantó en 1810 la edícula actual sobre la tumba venerada. En 1852 el «Statu quo» fijó el reparto de la basílica entre las comunidades.",
+   plano:"Dato", fuente:"Custodia de Tierra Santa, historia del santuario."},
+  {anio:"1149", corto:"1099–1149", periodo:"Periodo cruzado", nombre:"Una sola iglesia", t:"piedra", h:"5rem",
+   texto:"Los cruzados tomaron Jerusalén el 15 de julio de 1099 y unieron bajo un mismo techo el Calvario y la tumba. La iglesia se consagró el 15 de julio de 1149, fecha que la Custodia sigue celebrando como dedicación de la basílica.",
+   plano:"Dato", fuente:"Custodia de Tierra Santa; Christian Information Center."},
+  {anio:"1048", corto:"1009–1048", periodo:"Periodo islámico temprano y bizantino medio", nombre:"Destruida y levantada", t:"ruina", h:"4.5rem",
+   texto:"En 1009 el califa fatimí al-Hakim ordenó destruir la iglesia; solo resistieron partes de la rotonda constantiniana. El emperador Constantino IX Monómaco completó la restauración en 1048, ya sin la gran basílica original.",
+   plano:"Dato", fuente:"Custodia de Tierra Santa, historia del santuario."},
+  {anio:"335", corto:"324–335", periodo:"Periodo bizantino", nombre:"La basílica de Constantino", t:"marmol", h:"5.5rem",
+   texto:"El obispo Macario empezó a despejar el lugar en 324–325. El conjunto se inauguró el 13 de septiembre de 335: rotonda de la Anástasis sobre la tumba, patio y basílica. Delante de la edícula se ha hallado un pavimento de losas de finales del siglo IV, fechado por monedas del emperador Valente.",
+   plano:"Dato", fuente:"Custodia de Tierra Santa; comunicado de julio de 2023."},
+  {anio:"s. II", corto:"c. 135", periodo:"Periodo romano tardío", nombre:"Un templo encima", t:"piedra", h:"4.5rem",
+   texto:"Tras la segunda revuelta judía, Adriano fundó la colonia de Aelia Capitolina y levantó un templo pagano sobre el lugar. Los autores cristianos del siglo IV cuentan que Constantino lo derribó para buscar la tumba. Lo sabemos sobre todo por esos textos; los restos de ese templo siguen en estudio.",
+   plano:"Tradición recogida por escrito en el siglo IV", fuente:"Custodia de Tierra Santa; Eusebio de Cesarea, Vida de Constantino."},
+  {anio:"s. I", corto:"30–42", periodo:"Periodo romano temprano (herodiano)", nombre:"Huerto y tumbas", huerto:true, t:"huerto", h:"6rem",
+   texto:"La cantera abandonada se convirtió en pequeños huertos, con tumbas familiares excavadas en sus paredes. Bajo el suelo se han identificado polen y semillas de olivo y de vid de hace unos dos mil años. En 41–42 la muralla de Herodes Agripa dejó el lugar dentro de la ciudad.",
+   plano:"Dato", fuente:"Sapienza (F. R. Stasolla), 2025; Custodia de Tierra Santa."},
+  {anio:"a. C.", corto:"s. VIII–I a. C.", periodo:"Hierro II a periodo helenístico", nombre:"La cantera", t:"cantera", h:"6.5rem",
+   texto:"Al principio fue roca. Fuera de la ciudad se explotó una cantera de piedra caliza durante siete siglos. Sus cortes son la forma más antigua que ha dejado el hombre en este lugar.",
+   plano:"Dato", fuente:"Custodia de Tierra Santa, historia del santuario."}
+ ];
+
+ var ol = document.getElementById('estratos');
+ var panelIn = document.getElementById('panelIn');
+ var panel = document.getElementById('panel');
+ var rango = document.getElementById('prof');
+ var actual = 0;
+
+ function ficha(c){
+  return '<p class="p-anio">'+c.anio+'</p><p class="p-periodo">'+c.periodo+' · '+c.corto+'</p><h3>'+c.nombre+'</h3><p>'+c.texto+'</p><p><span class="plano">'+c.plano+'.</span></p><p class="p-fuente">Fuente: '+c.fuente+'</p>';
+ }
+
+ capas.forEach(function(c,i){
+  var li = document.createElement('li');
+  li.className = 'estrato';
+  li.style.setProperty('--tex', tex[c.t]);
+  li.style.setProperty('--h', c.h);
+  li.innerHTML = '<button type="button" aria-pressed="false" data-i="'+i+'"><span class="anio">'+c.anio+'</span><span class="nombre">'+c.nombre+'</span></button><div class="detalle">'+ficha(c)+'</div>';
+  ol.appendChild(li);
+ });
+
+ function ir(i){
+  i = Math.max(0, Math.min(capas.length-1, i));
+  actual = i;
+  var c = capas[i];
+  ol.querySelectorAll('button').forEach(function(b,j){ b.setAttribute('aria-pressed', j===i ? 'true':'false'); });
+  rango.value = i;
+  rango.setAttribute('aria-valuetext', c.anio+', '+c.nombre);
+  panel.classList.toggle('es-huerto', !!c.huerto);
+  if(reduce){ panelIn.innerHTML = ficha(c); return; }
+  panelIn.classList.add('cambia');
+  setTimeout(function(){ panelIn.innerHTML = ficha(c); panelIn.classList.remove('cambia'); }, 200);
+ }
+ ol.addEventListener('click', function(e){ var b = e.target.closest('button'); if(b) ir(+b.dataset.i); });
+ rango.addEventListener('input', function(){ ir(+rango.value); });
+ document.getElementById('subir').addEventListener('click', function(){ ir(actual-1); });
+ document.getElementById('bajarBtn').addEventListener('click', function(){ ir(actual+1); });
+ panelIn.innerHTML = ficha(capas[0]);
+ ol.querySelector('button').setAttribute('aria-pressed','true');
+
+ // Longitud real de cada trazo
+ document.querySelectorAll('.trazo path, .trazo circle, .trazo ellipse, .trazo rect, .trazo line').forEach(function(el){ if(el.getTotalLength){ try{ el.style.setProperty('--len', Math.ceil(el.getTotalLength())+2); }catch(e){} } });
+
+ // Revelados (una sola vez)
+ var els = document.querySelectorAll('.rv, .trazo');
+ if(!('IntersectionObserver' in window) || reduce){ els.forEach(function(e){ e.classList.add('in'); }); }
+ else {
+  var io = new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ x.target.classList.add('in'); io.unobserve(x.target); } }); }, {rootMargin:'0px 0px -12% 0px', threshold:.12});
+  els.forEach(function(e){ io.observe(e); });
+ }
+
+ // Navegación: sección actual
+ var links = document.querySelectorAll('.nav ul a');
+ var secs = Array.prototype.map.call(links, function(a){ return document.querySelector(a.getAttribute('href')); });
+ if('IntersectionObserver' in window){
+  var io2 = new IntersectionObserver(function(en){ en.forEach(function(x){ if(x.isIntersecting){ links.forEach(function(a){ a.removeAttribute('aria-current'); }); var j = secs.indexOf(x.target); if(j>-1) links[j].setAttribute('aria-current','true'); } }); }, {rootMargin:'-45% 0px -50% 0px'});
+  secs.forEach(function(s){ if(s) io2.observe(s); });
+ }
+})();
+</script>
+</body>
+</html>
