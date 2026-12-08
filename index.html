@@ -222,6 +222,18 @@ html:has(.visor[open]){overflow:hidden}
  .panel{position:relative;top:0;min-height:0;margin:0 0 var(--space-4);order:1}
  .estratos{order:2}
  .estrato button{grid-template-columns:4.75rem 1fr;min-height:3.5rem}
+ /* Móvil: la ficha se despliega bajo la capa elegida y el control queda a mano */
+ .js .panel{display:none}
+ .js .control{position:sticky;top:4.25rem;z-index:5;background:var(--bg-3);padding:.5rem 0;margin-bottom:var(--space-3);flex-wrap:nowrap;gap:.5rem}
+ .js .control label{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ .js .control input[type=range]{flex:1 1 auto;min-width:0}
+ .estrato{scroll-margin-top:calc(4.25rem + 64px + var(--space-2))}
+ .js .estrato.activo .detalle{display:block;background:var(--bg);animation:despliega var(--dur-ui) var(--ease-out)}
+ .detalle .p-anio{display:none}
+ .detalle .p-periodo{color:var(--muted);font-size:var(--step-small);margin:0 0 var(--space-1);padding-top:var(--space-2)}
+ .detalle h3{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+ .detalle .p-fuente{color:var(--muted);font-size:var(--step-small);margin:0}
+ @keyframes despliega{from{opacity:0}}
 }
 
 /* Hoy */
@@ -597,11 +609,13 @@ footer .pie p{margin:0;max-width:44ch}
   ol.appendChild(li);
  });
 
- function ir(i){
+ var movil = matchMedia('(max-width:900px)');
+ function ir(i, desplazar){
   i = Math.max(0, Math.min(capas.length-1, i));
   actual = i;
   var c = capas[i];
-  ol.querySelectorAll('button').forEach(function(b,j){ b.setAttribute('aria-pressed', j===i ? 'true':'false'); });
+  ol.querySelectorAll('button').forEach(function(b,j){ b.setAttribute('aria-pressed', j===i ? 'true':'false'); b.parentNode.classList.toggle('activo', j===i); });
+  if(movil.matches && desplazar){ var li = ol.children[i]; setTimeout(function(){ var t = li.getBoundingClientRect().top, alto = innerHeight; if(t < 140 || t > alto*0.6) li.scrollIntoView({block:'start', behavior: reduce ? 'auto' : 'smooth'}); }, 30); }
   rango.value = i;
   rango.setAttribute('aria-valuetext', c.anio+', '+c.nombre);
   panel.classList.toggle('es-huerto', !!c.huerto);
@@ -609,12 +623,13 @@ footer .pie p{margin:0;max-width:44ch}
   panelIn.classList.add('cambia');
   setTimeout(function(){ panelIn.innerHTML = ficha(c); panelIn.classList.remove('cambia'); }, 200);
  }
- ol.addEventListener('click', function(e){ var b = e.target.closest('button'); if(b) ir(+b.dataset.i); });
- rango.addEventListener('input', function(){ ir(+rango.value); });
- document.getElementById('subir').addEventListener('click', function(){ ir(actual-1); });
- document.getElementById('bajarBtn').addEventListener('click', function(){ ir(actual+1); });
+ ol.addEventListener('click', function(e){ var b = e.target.closest('button'); if(b) ir(+b.dataset.i, true); });
+ rango.addEventListener('input', function(){ ir(+rango.value, true); });
+ document.getElementById('subir').addEventListener('click', function(){ ir(actual-1, true); });
+ document.getElementById('bajarBtn').addEventListener('click', function(){ ir(actual+1, true); });
  panelIn.innerHTML = ficha(capas[0]);
  ol.querySelector('button').setAttribute('aria-pressed','true');
+ ol.firstElementChild.classList.add('activo');
 
  // Imágenes ampliables: el pie de foto se lee completo en el visor
  var visor = document.getElementById('visor');
